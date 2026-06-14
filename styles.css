@@ -62,15 +62,17 @@ body.yendo{ opacity:0; transition:opacity .42s ease; }   /* transicion entre pag
 /* =========================================================
    PAGINA 2 — pregunta + dibujo
    ========================================================= */
-.panel{ min-height:100svh; display:flex; flex-direction:column; justify-content:center; gap:18px; padding:12svh 24px; }
+.panel{ min-height:100svh; display:flex; flex-direction:column; justify-content:center; gap:16px; padding:8svh 24px; }
 .panel .bloque{ opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
 .panel.visible .bloque{ opacity:1; transform:none; }
 
 .instruccion{ font-family:var(--display); font-size:clamp(28px,9vw,52px); text-transform:uppercase; margin:0; line-height:1; }
 .ayuda{ font-size:15px; color:var(--apagado); max-width:34ch; }
-.tablero{ position:relative; width:100%; height:46svh; margin-top:6px; border:1px dashed rgba(217,199,161,.28); border-radius:3px; background:rgba(0,0,0,.18); touch-action:none; overflow:hidden; }
-.tablero canvas{ position:absolute; inset:0; width:100%; height:100%; display:block; }
-.marca-toque{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:var(--maquina); font-size:14px; color:var(--apagado); pointer-events:none; }
+.tablero{ position:relative; width:100%; height:58svh; margin-top:6px; border:1px dashed rgba(217,199,161,.28); border-radius:3px; background:rgba(0,0,0,.18); touch-action:none; overflow:hidden; }
+.tablero .guia{ position:absolute; inset:0; z-index:0; display:flex; align-items:center; justify-content:center; pointer-events:none; }
+.tablero .guia .fig{ height:88%; width:auto; fill:none; stroke:var(--papel); stroke-width:2.5; stroke-dasharray:5 8; stroke-linecap:round; opacity:.22; }
+.tablero canvas{ position:absolute; inset:0; z-index:1; width:100%; height:100%; display:block; }
+.marca-toque{ position:absolute; inset:0; z-index:2; display:flex; align-items:flex-end; justify-content:center; padding-bottom:12px; font-family:var(--maquina); font-size:13px; color:var(--apagado); pointer-events:none; }
 .controles{ display:flex; gap:10px; margin-top:12px; }
 .controles .btn{ flex:1; text-align:center; }
 .cierre-dibujo{ font-family:var(--maquina); color:var(--hueso); font-size:15px; margin-top:16px; opacity:0; transform:translateY(8px); transition:opacity .6s ease, transform .6s ease; }

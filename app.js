@@ -79,7 +79,11 @@ function initPregunta(){
       <div class="ficha bloque"><span class="reg">${DATOS.meta.registro}</span> · ${D.num}</div>
       <h2 class="instruccion bloque">${D.instruccion}</h2>
       <p class="ayuda bloque">${D.ayuda}</p>
-      <div class="tablero bloque"><canvas id="lienzo"></canvas><div class="marca-toque" id="marcaToque">Trazá acá</div></div>
+      <div class="tablero bloque">
+        <div class="guia">${SVG_FIG}</div>
+        <canvas id="lienzo"></canvas>
+        <div class="marca-toque" id="marcaToque">Seguí la guía con el dedo</div>
+      </div>
       <div class="controles bloque">
         <button class="btn btn--ghost" id="btnOtra">Otra vez</button>
         <button class="btn" id="btnListo" disabled>Listo</button>

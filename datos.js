@@ -29,7 +29,7 @@ const DATOS = {
   dibujo: {
     num: "02",
     instruccion: "Dibujá una silueta",
-    ayuda: "Arrastrá el dedo para trazar un cuerpo. Cuando lo cierres, va a caminar con vos.",
+    ayuda: "Seguí la figura guía con el dedo. Cuando cierres el cuerpo, va a caminar con vos.",
     cierre: "Eso que acabás de hacer, miles lo hicieron una sola noche de 1983.",
     accion: "Caminá con ella"
   },
